@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js"></script>
+
+</head>
+<body>
+    <div class="navbar">
+        <a class="nav" href="#homeid">Home</a>
+        <a class="nav" href="#secid">About</a>
+        <a class="nav" href="#thrdid">Project</a>
+        <a class="nav" href="#frthid">Skills</a>
+        <a class="nav" href="#ffthid">Contact</a>
+        <div id="naz">NZ</div>
+    </div>
+
+    <div id="homeid" class="home">
+        <h1 style="font-family: 'Times New Roman', Times, serif;"><span>Hi i'm</span><br>NAZAL FABIR</h1>
+        <h2>Intern</h2>
+        <h3>@Bridgeon skillversity</h3>
+        <a href="#ffthid"><input id="contact" type="button" value="Contact Me"></a><br><br>
+        <a href="https://www.instagram.com/nazalfabir?igsh=MW9ncXg1djUyaHhrZg%3D%3D&utm_source=qr"><img src="insta-removebg-preview.png" id="insta" class="smedia"></a>
+        <a href="https://www.linkedin.com/in/nazal-fabir-516877401?utm_source=share_via&utm_content=profile&utm_medium=member_ios"><img src="linkedin.png" id="linkedin" class="smedia"></a>
+        <a href=""><img src="xlogo.webp" id="xtwitter" class="smedia"></a>
+        <a href="https://github.com/nazalfabir7-wq"><img src="github.jpg" id="github" class="smedia"></a>
+         <div class="dp">
+            <img src="WhatsApp Image 2026-05-23 at 2.33.21 PM.jpeg" alt="nazal">
+        </div>
+
+    </div>
+    <div id="secid" class="sec">
+        <h1>About Me</h1>
+        <p>I'm <strong>Nazal Fabir</strong>, from Parappanangadi, Malappuram<br> I'm a intern at Bridgeon Skillversity. I'm here after completing my degree in BSc Computer science under the calicut university<br><br> I am currently doing an internship at Bridgeon Skillversity. I am passionate about learning new technologies and improving my technical skills through practical experience and real-world projects.<br><br>
+
+As an intern, I am focused on building knowledge in the IT field, enhancing my problem-solving abilities, and gaining professional experience. I am eager to grow in my career, explore innovative ideas, and develop myself both personally and professionally. </p>
+<footer>...</footer>
+    </div>
+
+    <div id="thrdid" class="thrd">
+        <h1>Project</h1>
+    </div>
+    <div id="frthid" class="frth">
+        <h1>Skills</h1>
+        <div class="imgmain">
+        <div class="htmlimg">
+            <img src="html-removebg-preview.png" alt="" id="htmls">
+        </div>
+        <div class="cssimg">
+            <img src="css3-logo-png-transparent.png" alt="" id="csss">
+        </div>
+    </div>
+    </div>
+    <div id="ffthid" class="ffth">
+        <h1>Connect Me</h1>
+        <p id="cnnct">lets make a project together</p>
+        <div class="subffth">
+            <input type="text" id="name" placeholder="Enter your name" required><br><br>
+            
+            <input type="email" id="email" placeholder="Enter your Email" required><br><br>
+            <input type="text" id="subject" placeholder="Subject" required><br><br>
+            <textarea type="text" id="message" placeholder="Your message" required></textarea><br><br><br>
+            <input type="button" id="bttn" value="Connect" onclick="sendMail()">
+        </div>
+        <footer id="nb" style="font-size: 14px;">
+            NB: It may take some time to respond
+        </footer>
+
+    </div>
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "-kXe0Mowv-Gx9je_R",
+      });
+   })();
+</script>
+
+    
+</body>
+</html>
