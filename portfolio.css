@@ -160,12 +160,23 @@ span{
     margin-left :-10px;
 }
 
-#naz {
+.naz {
+    position: fixed;
+    z-index: 2;
+    background-color:  rgb(122, 122, 122);
     color: white;
-    font-size: 30px;
-    display: flex;
-    flex-direction: row-reverse;
-    width: 55%;
+    font-size: 25px;
+    margin-top: -2px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-left: 90%;
+    width: 50px;
+    text-align: center;
+    border-style: solid;
+    border-width: 2px;
+    border-radius: 80px;
+    
+    border-color: white;
 }
 
 strong{
@@ -314,11 +325,26 @@ footer{
 
 
 @media (max-width: 900px) {
+
+    .navbar{
+        display: flex;
+        width: 100%;
+        
+
+    }
+    .nav:link{
+        font-size: 15px;
+        padding-top: 5px;
+        padding-left: 10px;
+    }
+   
   
 
-    #naz{
-        margin-right:50px;
-        margin-top:-5px;
+    .naz{
+        margin-left: 85%;
+        margin-top: 1px;
+        font-size: 20px;
+        width: 45px;
 
     }
 
@@ -332,7 +358,7 @@ footer{
         margin-top: 150px;
     }
     .dp{
-        margin-top: -300px;
+        margin-top: -330px;
       
     
     }
